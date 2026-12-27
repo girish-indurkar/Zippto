@@ -76,9 +76,11 @@ def ask_ai_analyst(question: str, provider: str, api_key: str, context: Dict[str
                      {"contents": [{"parts": [{"text": f"{system}\n\nQuestion: {question}"}]}]})
         text = "".join(p.get("text", "") for p in data["candidates"][0]["content"]["parts"] if not p.get("thought"))
     else:
-        data = _call(provider, BASES[provider] + "/chat/completions", api_key,
-                     {"model": model, "messages": [{"role": "system", "content": system},
-                                                   {"role": "user", "content": question}]})
+        payload = {"model": model, "messages": [{"role": "system", "content": system},
+                                                {"role": "user", "content": question}]}
+        if provider == "Groq":
+            payload["max_completion_tokens"] = 900
+        data = _call(provider, BASES[provider] + "/chat/completions", api_key, payload)
         text = data["choices"][0]["message"]["content"]
     found = re.search(r"\{.*\}", text, re.S)
     if not found:
