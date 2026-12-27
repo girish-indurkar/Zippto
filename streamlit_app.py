@@ -43,8 +43,8 @@ RIDER = RIDER.replace("<svg ", '<svg xmlns="http://www.w3.org/2000/svg" ')
 RIDER = f'<img alt="Delivery rider" width="96" src="data:image/svg+xml;base64,{base64.b64encode(RIDER.encode()).decode()}">'
 
 CSS = """<style>
-.block-container{padding-top:1.1rem;padding-bottom:1.5rem;max-width:1500px}
-[data-testid="stHeader"]{background:transparent;height:2.4rem}
+.block-container{padding-top:2.6rem;padding-bottom:1.5rem;max-width:1500px}
+[data-testid="stHeader"]{background:transparent !important;height:2.4rem}
 [data-testid="stSidebar"]{background:#fff;border-right:1px solid #E4DEF5}
 .hero{background:#2E0854;color:#fff;border-radius:14px;padding:16px 22px;display:flex;justify-content:space-between;align-items:center;overflow:hidden}
 .hero h1{font-size:26px;margin:0;color:#fff;padding:0}.hero p{margin:6px 0 0;color:#FFFFFF;font-size:15px;font-weight:700;line-height:1.4}
@@ -88,7 +88,8 @@ def night_css():
     rnd = random.Random(7)
     def stars(n): return ",".join(f"{rnd.randint(0, 100)}vw {rnd.randint(0, 100)}vh #fff" for _ in range(n))
     return f"""<style>
-.stApp,[data-testid="stHeader"]{{background:#0F071A}}
+.stApp{{background:#0F071A}}
+[data-testid="stHeader"]{{background:transparent !important}}
 .stApp::before,.stApp::after{{content:"";position:fixed;left:0;top:0;width:2px;height:2px;border-radius:50%;pointer-events:none;z-index:0;box-shadow:{stars(90)};animation:tw 3s ease-in-out infinite alternate}}
 .stApp::after{{width:3px;height:3px;box-shadow:{stars(30)};animation-delay:1.5s}}
 @keyframes tw{{from{{opacity:.25}}to{{opacity:.9}}}}
