@@ -1,4 +1,8 @@
-# Night Owl: decision memo for the CFO
+##  CFO decision memo
+**To:** Chief Financial Officer
+**From:** Girish Indurkar
+**Date:** 27 December 2026
+
 
 **Decision: end free delivery now. Stop night delivery in Gurugram and Hyderabad. Keep Bengaluru and Mumbai as a 4-week trial with targets.**
 
