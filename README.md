@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FDE047,45:FF3269,100:4C1D95&height=230&section=header&text=Zippto%20Night%20Owl&fontSize=62&fontColor=ffffff&fontAlignY=40&desc=Night%20delivery%20economics%2C%20decoded&descAlignY=60&descSize=18&animation=fadeIn" width="100%" alt="Zippto Night Owl banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:FDE047,45:FF3269,100:4C1D95&amp;height=230&amp;section=header&amp;text=Zippto%20Night%20Owl&amp;fontSize=62&amp;fontColor=ffffff&amp;fontAlignY=40&amp;desc=Night%20delivery%20economics%2C%20decoded&amp;descAlignY=60&amp;descSize=18&amp;animation=fadeIn" width="100%" alt="Zippto Night Owl banner" />
 
 <h1>Zippto Night Owl 🌙</h1>
 
@@ -12,25 +12,16 @@ night-delivery window. It ships a hardened data pipeline, a 12-panel interactive
 randomised-experiment readout, an auto-generated CFO memo, and an AI analyst that writes its own SQL.
 </p>
 
-<!-- Status badges -->
-<a href="https://zippto-night-delivery-service.streamlit.app/"><img src="https://img.shields.io/badge/Live_Demo-Streamlit_Cloud-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live demo" /></a>
-<img src="https://img.shields.io/badge/Data-316,981_orders-4C1D95?style=for-the-badge" alt="316,981 orders" />
-<img src="https://img.shields.io/badge/Cities-4-6D28D9?style=for-the-badge" alt="4 cities" />
-<img src="https://img.shields.io/badge/Weeks-16-7C3AED?style=for-the-badge" alt="16 weeks" />
-<img src="https://img.shields.io/badge/version-1.0.0-FDE047?style=for-the-badge&labelColor=2E0854" alt="version" />
+<a href="https://zippto-night-delivery-service.streamlit.app/"><img src="https://img.shields.io/badge/Live_Demo-FF4B4B?style=for-the-badge&amp;logo=streamlit&amp;logoColor=white" alt="Live Demo" /></a>
+<a href="docs/REPORT.md"><img src="https://img.shields.io/badge/Report-4C1D95?style=for-the-badge" alt="Report" /></a>
+<a href="docs/CFO_MEMO.md"><img src="https://img.shields.io/badge/CFO_Memo-FF3269?style=for-the-badge" alt="CFO Memo" /></a>
+<a href="https://github.com/girish-indurkar/Zippto"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
 
 <br/><br/>
 
-<!-- CTA buttons -->
-<a href="https://zippto-night-delivery-service.streamlit.app/"><img src="https://img.shields.io/badge/🚀_Live_Demo-6D28D9?style=for-the-badge" alt="Live Demo" /></a>
-<a href="docs/REPORT.md"><img src="https://img.shields.io/badge/📄_Report-4C1D95?style=for-the-badge" alt="Report" /></a>
-<a href="docs/CFO_MEMO.md"><img src="https://img.shields.io/badge/💰_CFO_Memo-FF3269?style=for-the-badge" alt="CFO Memo" /></a>
-<a href="#-quick-start"><img src="https://img.shields.io/badge/⚡_Quick_Start-1E1B4B?style=for-the-badge" alt="Quick Start" /></a>
-<a href="https://github.com/girish-indurkar/Zippto"><img src="https://img.shields.io/badge/⭐_GitHub_Repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&pause=1200&color=C4B5FD&center=true&vCenter=true&width=760&lines=Clean+340%2C249+raw+rows+down+to+316%2C981+delivered+orders;Prove+unit+economics+per+hour+band+and+city;Run+a+randomised+free-delivery+experiment;Let+an+LLM+write+SQL+against+a+read-only+DuckDB" alt="typing" />
+| 📦 Records | 🌆 Cities | 📅 Weeks | 🔖 Version |
+|:--:|:--:|:--:|:--:|
+| **316,981** | **4** | **16** | **v1.0.0** |
 
 </div>
 
@@ -139,7 +130,7 @@ Mobile-first breakpoints, `prefers-reduced-motion` support, and a splash screen 
 
 <div align="center">
 
-<a href="https://zippto-night-delivery-service.streamlit.app/"><img src="https://img.shields.io/badge/▶_Open_the_live_dashboard-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Open live dashboard" /></a>
+<a href="https://zippto-night-delivery-service.streamlit.app/"><img src="https://img.shields.io/badge/Open_the_live_dashboard-FF4B4B?style=for-the-badge&amp;logo=streamlit&amp;logoColor=white" alt="Open live dashboard" /></a>
 
 <sub>Hosted on Streamlit Community Cloud · always on · no login required · mobile-friendly</sub>
 
@@ -237,37 +228,41 @@ sequenceDiagram
 
 ## 🛠 Tech Stack
 
-**Core runtime**
+<table align="center">
+  <tr>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/python/3776AB" width="44" height="44" alt="Python" /><br/><b>Python</b><br/><sub>Analysis language</sub></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/duckdb/FFB300" width="44" height="44" alt="DuckDB" /><br/><b>DuckDB</b><br/><sub>Analytical SQL engine</sub></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/pandas/150458" width="44" height="44" alt="pandas" /><br/><b>pandas</b><br/><sub>Data wrangling</sub></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/numpy/4D77CF" width="44" height="44" alt="NumPy" /><br/><b>NumPy</b><br/><sub>Numerics</sub></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/scipy/8CAAE6" width="44" height="44" alt="SciPy" /><br/><b>SciPy</b><br/><sub>Statistics</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/plotly/3F4F75" width="44" height="44" alt="Plotly" /><br/><b>Plotly</b><br/><sub>Interactive charts</sub></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/streamlit/FF4B4B" width="44" height="44" alt="Streamlit" /><br/><b>Streamlit</b><br/><sub>Dashboard app</sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="44" height="44" alt="Docker" /><br/><b>Docker</b><br/><sub>Packaging</sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="44" height="44" alt="Git" /><br/><b>Git</b><br/><sub>Version control</sub></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/github/181717" width="44" height="44" alt="GitHub" /><br/><b>GitHub</b><br/><sub>Hosting</sub></td>
+  </tr>
+</table>
 
-<img src="https://img.shields.io/badge/Python-3.13-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/DuckDB-2.0-FFF000?style=flat-square&logo=duckdb&logoColor=black" alt="DuckDB" />
-<img src="https://img.shields.io/badge/pandas-3.1-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas" />
-<img src="https://img.shields.io/badge/NumPy-2.5-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
-<img src="https://img.shields.io/badge/PyArrow-26-FF6F61?style=flat-square&logo=apache&logoColor=white" alt="PyArrow" />
+**Also in the stack**
 
-**Statistics & modelling**
+| Component | Purpose |
+|:--|:--|
+| **PyArrow** | Parquet I/O for the cleaned order table |
+| **Statsmodels** | p-values and confidence intervals |
+| **Playwright** | Headless Chromium → PDF reports |
 
-<img src="https://img.shields.io/badge/SciPy-1.18-8CAAE6?style=flat-square&logo=scipy&logoColor=white" alt="SciPy" />
-<img src="https://img.shields.io/badge/Statsmodels-0.15-4B0082?style=flat-square" alt="Statsmodels" />
+**AI providers — Ask the Data (optional)**
 
-**Presentation & reporting**
+| Provider | Role |
+|:--|:--|
+| **Google Gemini** | Natural-language → SQL |
+| **OpenAI** | Natural-language → SQL |
+| **xAI Grok** | Natural-language → SQL |
+| **Groq** | Natural-language → SQL |
 
-<img src="https://img.shields.io/badge/Streamlit-1.69-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
-<img src="https://img.shields.io/badge/Plotly-7.3-3F4F75?style=flat-square&logo=plotly&logoColor=white" alt="Plotly" />
-<img src="https://img.shields.io/badge/Playwright-PDF-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright" />
-
-**AI providers (Ask the Data)**
-
-<img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" />
-<img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI" />
-<img src="https://img.shields.io/badge/xAI_Grok-000000?style=flat-square&logo=x&logoColor=white" alt="xAI" />
-<img src="https://img.shields.io/badge/Groq-F55036?style=flat-square&logo=fastapi&logoColor=white" alt="Groq" />
-
-**Repository health**
-
-<img src="https://img.shields.io/github/last-commit/girish-indurkar/Zippto?style=flat-square&color=6D28D9" alt="Last commit" />
-<img src="https://img.shields.io/github/repo-size/girish-indurkar/Zippto?style=flat-square&color=4C1D95" alt="Repo size" />
-<img src="https://img.shields.io/badge/OS-Windows_%7C_macOS_%7C_Linux-1E1B4B?style=flat-square" alt="Cross-platform" />
+<sub>Icons via [Simple Icons](https://simpleicons.org) and [Devicon](https://devicon.dev).</sub>
 
 <div align="right"><sub><a href="#zippto-night-owl">↑ Back to top</a></sub></div>
 
@@ -753,12 +748,12 @@ Every answer ships with the exact SQL that produced it in [`outputs/12_questions
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4C1D95,55:FF3269,100:FDE047&height=150&section=footer&text=Built%20for%20decision-makers%20who%20trust%20the%20numbers&fontSize=20&fontColor=ffffff&fontAlignY=72" width="100%" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:4C1D95,55:FF3269,100:FDE047&amp;height=150&amp;section=footer&amp;text=Built%20for%20decision-makers%20who%20trust%20the%20numbers&amp;fontSize=20&amp;fontColor=ffffff&amp;fontAlignY=72" width="100%" alt="footer" />
 
 **Zippto Night Owl** · Built by [Girish Indurkar](https://github.com/girish-indurkar)
 
-<a href="https://zippto-night-delivery-service.streamlit.app/"><img src="https://img.shields.io/badge/Live_Demo-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Live" /></a>
-<a href="https://github.com/girish-indurkar/Zippto"><img src="https://img.shields.io/badge/Source-181717?style=flat-square&logo=github&logoColor=white" alt="Source" /></a>
+<a href="https://zippto-night-delivery-service.streamlit.app/"><img src="https://img.shields.io/badge/Live_Demo-FF4B4B?style=flat-square&amp;logo=streamlit&amp;logoColor=white" alt="Live" /></a>
+<a href="https://github.com/girish-indurkar/Zippto"><img src="https://img.shields.io/badge/Source-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Source" /></a>
 <a href="docs/REPORT.md"><img src="https://img.shields.io/badge/Full_Report-4C1D95?style=flat-square" alt="Report" /></a>
 
 <sub><a href="#zippto-night-owl">↑ Back to top</a></sub>
