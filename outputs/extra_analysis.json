@@ -1,0 +1,170 @@
+{
+  "breakeven": [
+    {
+      "City": "Bengaluru",
+      "Orders per store-night now": 45.0,
+      "Break-even now": 46.6,
+      "Est. orders without free delivery": 41.8,
+      "Break-even without free delivery": 37.2,
+      "Same, after refunds": 47.8,
+      "Est. CM/order": 6.85,
+      "Est. CM/order after refunds": -6.85
+    },
+    {
+      "City": "Mumbai",
+      "Orders per store-night now": 40.1,
+      "Break-even now": 47.9,
+      "Est. orders without free delivery": 37.3,
+      "Break-even without free delivery": 37.1,
+      "Same, after refunds": 47.5,
+      "Est. CM/order": 0.23,
+      "Est. CM/order after refunds": -13.29
+    },
+    {
+      "City": "Gurugram",
+      "Orders per store-night now": 23.4,
+      "Break-even now": 48.2,
+      "Est. orders without free delivery": 21.8,
+      "Break-even without free delivery": 37.7,
+      "Same, after refunds": 48.6,
+      "Est. CM/order": -44.6,
+      "Est. CM/order after refunds": -58.33
+    },
+    {
+      "City": "Hyderabad",
+      "Orders per store-night now": 22.6,
+      "Break-even now": 46.3,
+      "Est. orders without free delivery": 21.0,
+      "Break-even without free delivery": 36.3,
+      "Same, after refunds": 43.1,
+      "Est. CM/order": -46.12,
+      "Est. CM/order after refunds": -56.02
+    }
+  ],
+  "experiment": [
+    {
+      "Metric": "Night conversion (share of users)",
+      "Control": 0.2118,
+      "Free delivery": 0.2153,
+      "Difference": 0.0035,
+      "95% CI": "-0.0043 to 0.0114",
+      "p": "0.38"
+    },
+    {
+      "Metric": "Night orders per user",
+      "Control": 0.6501,
+      "Free delivery": 0.7467,
+      "Difference": 0.0966,
+      "95% CI": "0.0670 to 0.1262",
+      "p": "1.7e-10"
+    },
+    {
+      "Metric": "Night AOV (Rs)",
+      "Control": 474.54,
+      "Free delivery": 475.54,
+      "Difference": 0.99,
+      "95% CI": "-4.21 to 6.19",
+      "p": "0.71"
+    },
+    {
+      "Metric": "Night CM per user, before store cost (Rs)",
+      "Control": 40.2984,
+      "Free delivery": 27.8211,
+      "Difference": -12.4774,
+      "95% CI": "-14.1554 to -10.7993",
+      "p": "5.5e-48"
+    },
+    {
+      "Metric": "All-day CM per user, before store cost (Rs)",
+      "Control": 371.8357,
+      "Free delivery": 364.3706,
+      "Difference": -7.465,
+      "95% CI": "-13.7720 to -1.1580",
+      "p": "0.02"
+    },
+    {
+      "Metric": "All-day orders per user",
+      "Control": 4.0714,
+      "Free delivery": 4.2006,
+      "Difference": 0.1292,
+      "95% CI": "0.0635 to 0.1949",
+      "p": "0.00012"
+    }
+  ],
+  "weekly_lift": [
+    {
+      "Week": 1,
+      "Lift %": 36.6,
+      "CI low %": 28.0,
+      "CI high %": 45.1
+    },
+    {
+      "Week": 2,
+      "Lift %": 27.2,
+      "CI low %": 18.9,
+      "CI high %": 35.5
+    },
+    {
+      "Week": 3,
+      "Lift %": 12.0,
+      "CI low %": 4.3,
+      "CI high %": 19.8
+    },
+    {
+      "Week": 4,
+      "Lift %": 14.4,
+      "CI low %": 6.5,
+      "CI high %": 22.4
+    },
+    {
+      "Week": 5,
+      "Lift %": 10.2,
+      "CI low %": 2.3,
+      "CI high %": 18.1
+    },
+    {
+      "Week": 6,
+      "Lift %": 12.5,
+      "CI low %": 4.7,
+      "CI high %": 20.3
+    },
+    {
+      "Week": 7,
+      "Lift %": 7.5,
+      "CI low %": -0.4,
+      "CI high %": 15.3
+    },
+    {
+      "Week": 8,
+      "Lift %": -0.0,
+      "CI low %": -7.5,
+      "CI high %": 7.4
+    }
+  ],
+  "forecast": [
+    {
+      "City": "Bengaluru",
+      "Forecast night orders per week (weeks 9-12)": 1211,
+      "Low": 1161,
+      "High": 1261
+    },
+    {
+      "City": "Gurugram",
+      "Forecast night orders per week (weeks 9-12)": 642,
+      "Low": 602,
+      "High": 681
+    },
+    {
+      "City": "Hyderabad",
+      "Forecast night orders per week (weeks 9-12)": 613,
+      "Low": 574,
+      "High": 652
+    },
+    {
+      "City": "Mumbai",
+      "Forecast night orders per week (weeks 9-12)": 1104,
+      "Low": 1042,
+      "High": 1167
+    }
+  ]
+}

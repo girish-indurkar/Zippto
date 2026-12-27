@@ -1,0 +1,119 @@
+{
+  "halo_effect": {
+    "cohorts": [
+      {
+        "cohort": "Day-Only User",
+        "users": 33032,
+        "avg_pre_day_orders": 3.399,
+        "avg_post_day_orders": 3.437,
+        "delta_day_orders": 0.038
+      },
+      {
+        "cohort": "Night Adopter",
+        "users": 8968,
+        "avg_pre_day_orders": 3.454,
+        "avg_post_day_orders": 3.439,
+        "delta_day_orders": -0.015
+      }
+    ],
+    "caveat": "Observational comparison: Night Adopters self-select into night ordering and may already be higher-frequency power users (selection bias)."
+  },
+  "four_week_night_forecast": [
+    {
+      "city": "Bengaluru",
+      "launch_week": 9,
+      "predicted_night_orders": 1148,
+      "type": "forecast"
+    },
+    {
+      "city": "Bengaluru",
+      "launch_week": 10,
+      "predicted_night_orders": 1123,
+      "type": "forecast"
+    },
+    {
+      "city": "Bengaluru",
+      "launch_week": 11,
+      "predicted_night_orders": 1098,
+      "type": "forecast"
+    },
+    {
+      "city": "Bengaluru",
+      "launch_week": 12,
+      "predicted_night_orders": 1073,
+      "type": "forecast"
+    },
+    {
+      "city": "Gurugram",
+      "launch_week": 9,
+      "predicted_night_orders": 633,
+      "type": "forecast"
+    },
+    {
+      "city": "Gurugram",
+      "launch_week": 10,
+      "predicted_night_orders": 628,
+      "type": "forecast"
+    },
+    {
+      "city": "Gurugram",
+      "launch_week": 11,
+      "predicted_night_orders": 623,
+      "type": "forecast"
+    },
+    {
+      "city": "Gurugram",
+      "launch_week": 12,
+      "predicted_night_orders": 619,
+      "type": "forecast"
+    },
+    {
+      "city": "Hyderabad",
+      "launch_week": 9,
+      "predicted_night_orders": 580,
+      "type": "forecast"
+    },
+    {
+      "city": "Hyderabad",
+      "launch_week": 10,
+      "predicted_night_orders": 568,
+      "type": "forecast"
+    },
+    {
+      "city": "Hyderabad",
+      "launch_week": 11,
+      "predicted_night_orders": 556,
+      "type": "forecast"
+    },
+    {
+      "city": "Hyderabad",
+      "launch_week": 12,
+      "predicted_night_orders": 544,
+      "type": "forecast"
+    },
+    {
+      "city": "Mumbai",
+      "launch_week": 9,
+      "predicted_night_orders": 1075,
+      "type": "forecast"
+    },
+    {
+      "city": "Mumbai",
+      "launch_week": 10,
+      "predicted_night_orders": 1065,
+      "type": "forecast"
+    },
+    {
+      "city": "Mumbai",
+      "launch_week": 11,
+      "predicted_night_orders": 1055,
+      "type": "forecast"
+    },
+    {
+      "city": "Mumbai",
+      "launch_week": 12,
+      "predicted_night_orders": 1045,
+      "type": "forecast"
+    }
+  ]
+}

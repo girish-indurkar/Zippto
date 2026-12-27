@@ -1,0 +1,130 @@
+{
+  "srm": {
+    "control_users": 20902,
+    "free_delivery_users": 21098,
+    "chi2_stat": 0.9147,
+    "p_value": 0.3389,
+    "passed": true
+  },
+  "pre_launch_balance": [
+    {
+      "experiment_group": "control",
+      "pre_orders": 71362,
+      "pre_orders_per_user": 3.4141,
+      "pre_aov": 577.87
+    },
+    {
+      "experiment_group": "free_delivery",
+      "pre_orders": 71893,
+      "pre_orders_per_user": 3.4076,
+      "pre_aov": 575.71
+    }
+  ],
+  "itt_metrics": {
+    "conversion_rate": {
+      "control": 21.175,
+      "control_ci": [
+        20.626,
+        21.734
+      ],
+      "free_delivery": 21.528,
+      "free_delivery_ci": [
+        20.979,
+        22.088
+      ],
+      "lift_pct": 1.67,
+      "p_value": 0.37727803183045366
+    },
+    "order_frequency": {
+      "control": 0.6501,
+      "control_ci": [
+        0.6304,
+        0.6699
+      ],
+      "free_delivery": 0.7467,
+      "free_delivery_ci": [
+        0.7246,
+        0.7688
+      ],
+      "lift_pct": 14.85,
+      "p_value": 1.6609750493178332e-10
+    },
+    "aov_gmv": {
+      "control": 474.54,
+      "control_ci": [
+        470.76,
+        478.33
+      ],
+      "free_delivery": 475.54,
+      "free_delivery_ci": [
+        472.0,
+        479.08
+      ],
+      "lift_pct": 0.21,
+      "p_value": 0.7071809123366387
+    },
+    "cm_per_user_before_store_cost": {
+      "control": 40.3,
+      "control_ci": [
+        38.96,
+        41.64
+      ],
+      "free_delivery": 27.82,
+      "free_delivery_ci": [
+        26.81,
+        28.83
+      ],
+      "p_value": 5.502783936403625e-48
+    }
+  },
+  "novelty_weekly": [
+    {
+      "launch_week": 1,
+      "control_orders_per_user": 0.0794,
+      "free_delivery_orders_per_user": 0.1084,
+      "lift_pct": 36.52
+    },
+    {
+      "launch_week": 2,
+      "control_orders_per_user": 0.0789,
+      "free_delivery_orders_per_user": 0.1003,
+      "lift_pct": 27.12
+    },
+    {
+      "launch_week": 3,
+      "control_orders_per_user": 0.0851,
+      "free_delivery_orders_per_user": 0.0954,
+      "lift_pct": 12.1
+    },
+    {
+      "launch_week": 4,
+      "control_orders_per_user": 0.079,
+      "free_delivery_orders_per_user": 0.0904,
+      "lift_pct": 14.43
+    },
+    {
+      "launch_week": 5,
+      "control_orders_per_user": 0.0801,
+      "free_delivery_orders_per_user": 0.0883,
+      "lift_pct": 10.24
+    },
+    {
+      "launch_week": 6,
+      "control_orders_per_user": 0.0815,
+      "free_delivery_orders_per_user": 0.0917,
+      "lift_pct": 12.52
+    },
+    {
+      "launch_week": 7,
+      "control_orders_per_user": 0.0819,
+      "free_delivery_orders_per_user": 0.088,
+      "lift_pct": 7.45
+    },
+    {
+      "launch_week": 8,
+      "control_orders_per_user": 0.0843,
+      "free_delivery_orders_per_user": 0.0842,
+      "lift_pct": -0.12
+    }
+  ]
+}

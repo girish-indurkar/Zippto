@@ -1,0 +1,302 @@
+{
+  "assumptions": {
+    "gross_margin_on_goods": 0.22,
+    "packaging_cost_per_order": 7.0,
+    "night_store_cost_per_store_per_night_inr": 2300.0,
+    "night_enabled_stores": 16,
+    "launch_nights": 56,
+    "total_night_store_cost_inr": 2060800.0
+  },
+  "by_window": [
+    {
+      "window_type": "Day",
+      "orders": 144383,
+      "avg_gmv": 575.3,
+      "avg_discount": 11.73,
+      "avg_delivery_fee": 15.0,
+      "avg_net_revenue": 138.99,
+      "avg_rider_cost": 34.81,
+      "avg_packaging_cost": 7.0,
+      "avg_refund_cost": 10.42,
+      "total_cm_excl_store": 14030313.759200111,
+      "total_cm_incl_ref_excl_store": 12526531.00920015,
+      "avg_night_store_cost": 0.0,
+      "cm_per_order_excl_refunds": 97.17,
+      "cm_per_order_incl_refunds": 86.76
+    },
+    {
+      "window_type": "Night",
+      "orders": 29343,
+      "avg_gmv": 475.08,
+      "avg_discount": 10.84,
+      "avg_delivery_fee": 11.58,
+      "avg_net_revenue": 113.71,
+      "avg_rider_cost": 58.0,
+      "avg_packaging_cost": 7.0,
+      "avg_refund_cost": 12.92,
+      "total_cm_excl_store": 1429286.5704000022,
+      "total_cm_incl_ref_excl_store": 1050288.2903999924,
+      "avg_night_store_cost": 70.23,
+      "cm_per_order_excl_refunds": -21.52,
+      "cm_per_order_incl_refunds": -34.44
+    }
+  ],
+  "night_by_city": [
+    {
+      "city": "Hyderabad",
+      "orders": 5061,
+      "avg_gmv": 478.21,
+      "avg_net_revenue": 114.65,
+      "avg_rider_cost": 58.0,
+      "avg_packaging_cost": 7.0,
+      "avg_refund_cost": 11.5,
+      "avg_night_store_cost": 101.8,
+      "cm_per_order_excl_refunds": -52.14,
+      "cm_per_order_incl_refunds": -63.64,
+      "total_cm_excl_refunds": -263896.17,
+      "total_cm_incl_refunds": -322097.27
+    },
+    {
+      "city": "Gurugram",
+      "orders": 5239,
+      "avg_gmv": 471.39,
+      "avg_net_revenue": 112.68,
+      "avg_rider_cost": 58.0,
+      "avg_packaging_cost": 7.0,
+      "avg_refund_cost": 12.88,
+      "avg_night_store_cost": 98.34,
+      "cm_per_order_excl_refunds": -50.65,
+      "cm_per_order_incl_refunds": -63.53,
+      "total_cm_excl_refunds": -265379.95,
+      "total_cm_incl_refunds": -332843.36
+    },
+    {
+      "city": "Mumbai",
+      "orders": 8973,
+      "avg_gmv": 472.94,
+      "avg_net_revenue": 113.01,
+      "avg_rider_cost": 58.0,
+      "avg_packaging_cost": 7.0,
+      "avg_refund_cost": 13.32,
+      "avg_night_store_cost": 57.42,
+      "cm_per_order_excl_refunds": -9.41,
+      "cm_per_order_incl_refunds": -22.73,
+      "total_cm_excl_refunds": -84421.58,
+      "total_cm_incl_refunds": -203950.19
+    },
+    {
+      "city": "Bengaluru",
+      "orders": 10070,
+      "avg_gmv": 477.32,
+      "avg_net_revenue": 114.39,
+      "avg_rider_cost": 58.0,
+      "avg_packaging_cost": 7.0,
+      "avg_refund_cost": 13.29,
+      "avg_night_store_cost": 51.16,
+      "cm_per_order_excl_refunds": -1.77,
+      "cm_per_order_incl_refunds": -15.06,
+      "total_cm_excl_refunds": -17815.72,
+      "total_cm_incl_refunds": -151620.88
+    }
+  ],
+  "by_hour": [
+    {
+      "hour_ist": 0,
+      "window_type": "Night",
+      "orders": 12281,
+      "avg_gmv": 475.64,
+      "avg_net_revenue": 113.85,
+      "avg_rider_cost": 58.0,
+      "cm_before_store_cost": 48.85
+    },
+    {
+      "hour_ist": 1,
+      "window_type": "Night",
+      "orders": 8796,
+      "avg_gmv": 473.46,
+      "avg_net_revenue": 113.2,
+      "avg_rider_cost": 58.0,
+      "cm_before_store_cost": 48.2
+    },
+    {
+      "hour_ist": 2,
+      "window_type": "Night",
+      "orders": 5303,
+      "avg_gmv": 475.11,
+      "avg_net_revenue": 113.93,
+      "avg_rider_cost": 58.0,
+      "cm_before_store_cost": 48.93
+    },
+    {
+      "hour_ist": 3,
+      "window_type": "Night",
+      "orders": 2963,
+      "avg_gmv": 477.45,
+      "avg_net_revenue": 114.24,
+      "avg_rider_cost": 58.0,
+      "cm_before_store_cost": 49.24
+    },
+    {
+      "hour_ist": 6,
+      "window_type": "Day",
+      "orders": 1407,
+      "avg_gmv": 579.61,
+      "avg_net_revenue": 139.63,
+      "avg_rider_cost": 34.0,
+      "cm_before_store_cost": 98.63
+    },
+    {
+      "hour_ist": 7,
+      "window_type": "Day",
+      "orders": 2922,
+      "avg_gmv": 576.16,
+      "avg_net_revenue": 139.36,
+      "avg_rider_cost": 34.0,
+      "cm_before_store_cost": 98.36
+    },
+    {
+      "hour_ist": 8,
+      "window_type": "Day",
+      "orders": 4297,
+      "avg_gmv": 571.28,
+      "avg_net_revenue": 138.03,
+      "avg_rider_cost": 34.0,
+      "cm_before_store_cost": 97.03
+    },
+    {
+      "hour_ist": 9,
+      "window_type": "Day",
+      "orders": 5903,
+      "avg_gmv": 572.88,
+      "avg_net_revenue": 138.52,
+      "avg_rider_cost": 34.0,
+      "cm_before_store_cost": 97.52
+    },
+    {
+      "hour_ist": 10,
+      "window_type": "Day",
+      "orders": 7253,
+      "avg_gmv": 573.93,
+      "avg_net_revenue": 138.69,
+      "avg_rider_cost": 34.0,
+      "cm_before_store_cost": 97.69
+    },
+    {
+      "hour_ist": 11,
+      "window_type": "Day",
+      "orders": 8763,
+      "avg_gmv": 572.83,
+      "avg_net_revenue": 138.49,
+      "avg_rider_cost": 34.0,
+      "cm_before_store_cost": 97.49
+    },
+    {
+      "hour_ist": 12,
+      "window_type": "Day",
+      "orders": 8742,
+      "avg_gmv": 581.49,
+      "avg_net_revenue": 140.32,
+      "avg_rider_cost": 34.0,
+      "cm_before_store_cost": 99.32
+    },
+    {
+      "hour_ist": 13,
+      "window_type": "Day",
+      "orders": 7191,
+      "avg_gmv": 579.69,
+      "avg_net_revenue": 139.96,
+      "avg_rider_cost": 34.0,
+      "cm_before_store_cost": 98.96
+    },
+    {
+      "hour_ist": 14,
+      "window_type": "Day",
+      "orders": 7345,
+      "avg_gmv": 579.19,
+      "avg_net_revenue": 139.88,
+      "avg_rider_cost": 34.0,
+      "cm_before_store_cost": 98.88
+    },
+    {
+      "hour_ist": 15,
+      "window_type": "Day",
+      "orders": 7226,
+      "avg_gmv": 577.15,
+      "avg_net_revenue": 139.26,
+      "avg_rider_cost": 34.0,
+      "cm_before_store_cost": 98.26
+    },
+    {
+      "hour_ist": 16,
+      "window_type": "Day",
+      "orders": 8931,
+      "avg_gmv": 578.99,
+      "avg_net_revenue": 139.89,
+      "avg_rider_cost": 34.0,
+      "cm_before_store_cost": 98.89
+    },
+    {
+      "hour_ist": 17,
+      "window_type": "Day",
+      "orders": 10199,
+      "avg_gmv": 569.06,
+      "avg_net_revenue": 137.62,
+      "avg_rider_cost": 34.0,
+      "cm_before_store_cost": 96.62
+    },
+    {
+      "hour_ist": 18,
+      "window_type": "Day",
+      "orders": 11572,
+      "avg_gmv": 570.13,
+      "avg_net_revenue": 137.79,
+      "avg_rider_cost": 34.0,
+      "cm_before_store_cost": 96.79
+    },
+    {
+      "hour_ist": 19,
+      "window_type": "Day",
+      "orders": 13255,
+      "avg_gmv": 574.23,
+      "avg_net_revenue": 138.79,
+      "avg_rider_cost": 34.0,
+      "cm_before_store_cost": 97.79
+    },
+    {
+      "hour_ist": 20,
+      "window_type": "Day",
+      "orders": 13008,
+      "avg_gmv": 575.69,
+      "avg_net_revenue": 139.04,
+      "avg_rider_cost": 34.0,
+      "cm_before_store_cost": 98.04
+    },
+    {
+      "hour_ist": 21,
+      "window_type": "Day",
+      "orders": 11713,
+      "avg_gmv": 577.37,
+      "avg_net_revenue": 139.44,
+      "avg_rider_cost": 34.0,
+      "cm_before_store_cost": 98.44
+    },
+    {
+      "hour_ist": 22,
+      "window_type": "Day",
+      "orders": 8833,
+      "avg_gmv": 573.43,
+      "avg_net_revenue": 138.63,
+      "avg_rider_cost": 42.0,
+      "cm_before_store_cost": 89.63
+    },
+    {
+      "hour_ist": 23,
+      "window_type": "Day",
+      "orders": 5823,
+      "avg_gmv": 578.59,
+      "avg_net_revenue": 139.62,
+      "avg_rider_cost": 42.0,
+      "cm_before_store_cost": 90.62
+    }
+  ]
+}
