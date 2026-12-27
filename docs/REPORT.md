@@ -1,4 +1,29 @@
-# Zippto Night Owl: report
+# Zippto Night Owl: are night orders making or losing money?
+
+Live dashboard: https://zippto-night-delivery-service.streamlit.app/
+Repository: https://github.com/girish-indurkar/Zippto
+
+## CFO decision memo
+**To:** Chief Financial Officer
+**From:** Girish Indurkar
+**Date:** 27 December 2026
+
+### Decision
+**End free delivery now. Stop night delivery in Gurugram and Hyderabad. Keep Bengaluru and Mumbai only as a 4-week trial with a stop rule.**
+
+### Evidence (8 weeks since launch)
+1. **Nights lose money.** Contribution margin is -Rs 21.52 per night order (-Rs 6.32 lakh in total), against +Rs 97.17 by day. All four cities are negative.
+2. **Free delivery does not pay.** Night orders per user rose 14.85%, but night margin per user (before store cost) fell Rs 12.48 (95% CI Rs 10.80 to 14.16).
+3. **The lift faded.** Weekly lift fell from about 37% in week 1 to about 0% in week 8.
+
+### Stop rule
+A trial city continues only if it averages at least 48 night orders per store-night (estimated break-even after refunds, with no free delivery). Current estimates are about 42 for Bengaluru and 37 for Mumbai, so the target is a real gap.
+
+### Risks
+- Only 8 weeks of data: habits and seasonality are unknown.
+- No control group for the night launch itself: night economics are accounting, not causal.
+- The break-even without free delivery is an estimate that assumes users behave like the control group.
+- Savings from closing assume the Rs 2,300 store-night cost is fully avoidable.
 
 ## M1. Data quality
 | Issue | Rows affected | Fix | Before / after |
@@ -34,7 +59,7 @@ CM per order (Rs) by hour band and city:
 
 The "without free delivery" columns are estimates: they assume every user orders as often, and earns the same margin, as the control group did.
 
-## M3. The 12 questions
+## M3. The 12 business questions
 | Q | Question | Answer |
 |---|---|---|
 | 1 | Delivered orders | 316,981 |
@@ -202,7 +227,7 @@ GROUP BY experiment_group
 ORDER BY experiment_group;
 ```
 
-## M4. Experiment: free delivery vs control
+## M4. Experiment readout
 Randomisation: 20,902 control and 21,098 free delivery (sample-ratio p = 0.34). Pre-launch orders per user are balanced (p = 0.83).
 Intention-to-treat, per assigned user. CM is before the fixed store cost.
 
@@ -233,18 +258,11 @@ Weekly lift in night orders (novelty check):
 The lift shrinks over the 8 weeks, so the average lift overstates what would last.
 
 ## M5. Dashboard
-Streamlit app `streamlit_app.py`. Live link: ADD LINK
+Streamlit app: https://zippto-night-delivery-service.streamlit.app/
 
-## M6. CFO memo
-See [CFO_MEMO.md](CFO_MEMO.md).
+Pages: Overview, Night vs Day, Drill-down, Unit economics, Customers, Experiment, Forecast and day orders, 12 questions, Data quality, CFO memo, Documents, Ask the data. Slicers: period, city, night or day, hour band, week, experiment group, refunds. Drill-down goes from city to store to week.
 
-## M7. AI judgment
-- Where AI helped: pipeline code, dashboard and report drafting.
-- Where it was wrong: DuckDB read `created_at` as a timezone-aware timestamp, and the generated SQL then added 5h30 again, shifting UTC rows by 11 hours on an India-time machine. Night share showed 20.31% instead of 16.89%. An AI-assisted review caught it.
-- How it was checked: pre-launch night orders and night orders at non-night stores must both be zero (both are after the fix), and the answers were recomputed separately in pandas.
-- TODO (write in your own words): what you checked yourself.
-
-## Bonus
+## Bonus analyses
 **Day orders.** Night users' change in day orders minus other users' change: -0.053 (95% CI -0.114 to 0.008, p = 0.09). Observational, not causal.
 
 **Forecast.** Trained on weeks 1-6, tested on weeks 7-8:
@@ -264,3 +282,48 @@ The forecast uses the average of the last 4 weeks, with a rough range of 2 stand
 | Gurugram | 642 | 602 | 681 |
 | Hyderabad | 613 | 574 | 652 |
 | Mumbai | 1104 | 1042 | 1167 |
+
+## Limitations
+- Margin excludes refunds unless stated. With refunds deducted the night figure is -Rs 34.44 per order.
+- Night economics have no control group; only the delivery-fee waiver was randomised.
+- Weekly lift estimates are noisy and arms may share riders and stores.
+- The forecast is a simple 4-week average with a rough range.
+- "Ask the data" depends on an external AI model; its commentary should be checked against the query result.
+
+## M6. CFO decision memo
+
+### Decision
+**End free delivery now. Stop night delivery in Gurugram and Hyderabad. Keep Bengaluru and Mumbai only as a 4-week trial with a stop rule.**
+
+### Evidence (8 weeks since launch)
+1. **Nights lose money.** Contribution margin is -Rs 21.52 per night order (-Rs 6.32 lakh in total), against +Rs 97.17 by day. All four cities are negative.
+2. **Free delivery does not pay.** Night orders per user rose 14.85%, but night margin per user (before store cost) fell Rs 12.48 (95% CI Rs 10.80 to 14.16).
+3. **The lift faded.** Weekly lift fell from about 37% in week 1 to about 0% in week 8.
+
+### Stop rule
+A trial city continues only if it averages at least 48 night orders per store-night (estimated break-even after refunds, with no free delivery). Current estimates are about 42 for Bengaluru and 37 for Mumbai, so the target is a real gap.
+
+### Risks
+- Only 8 weeks of data: habits and seasonality are unknown.
+- No control group for the night launch itself: night economics are accounting, not causal.
+- The break-even without free delivery is an estimate that assumes users behave like the control group.
+- Savings from closing assume the Rs 2,300 store-night cost is fully avoidable.
+
+## M7. AI judgment
+AI was used for pipeline code, the dashboard, report drafting and review.
+
+| What went wrong | How it was caught | Fix |
+|---|---|---|
+| UTC timestamps were converted to IST twice, so night share showed 20.31% instead of 16.89% | Night orders appeared before launch and at non-night stores | Read timestamps as text and add 5h30 once |
+| The same bug produced a false "night users order more by day" effect | Re-run after the timestamp fix | Effect is about zero |
+| An incomplete ninth week pulled the forecast down | AI-assisted review | Disappeared with the timestamp fix |
+| Dashboard margin left out night store cost, so night looked profitable | AI-assisted review against question 6 | Store cost allocated by city and week |
+
+Checks: the 12 answers were recomputed separately in pandas by the AI assistant.
+
+**What I checked myself:** 
+- I reviewed the SQL queries used for the 12 business questions.
+- I tested the dashboard pages, filters and night mode.
+- I tested the "Ask the data" API connection and checked the fixes for its errors.
+- I found that the Documents page was not showing its files and that one download crashed because a PDF was missing, and had both fixed.
+- I found that night mode was hard to read and had the colours and chart contrast improved.
