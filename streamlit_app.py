@@ -295,9 +295,29 @@ if page == "Experiment":
     chart(px.line(lift, x="Week", y=["Lift %", "CI low %", "CI high %"], markers=True, title="Weekly lift in night orders"))
     st.dataframe(pd.DataFrame(x["experiment"]).astype(str), hide_index=True, width="stretch")
 if page == "12 questions":
+    Q_TEXT = {
+        "Q1": "How many delivered orders are there after cleaning (all 16 weeks)?",
+        "Q2": "Net GMV (GMV minus refunds) by city since launch, ranked.",
+        "Q3": "Share of orders since launch that are night orders (%).",
+        "Q4": "Average order value (GMV) of night and of day orders since launch.",
+        "Q5": "On-time % (delivered within the promised minutes) for night and day orders since launch.",
+        "Q6": "Contribution margin per order for night and day orders since launch (net revenue after discounts, minus rider, packaging and night store cost, including store-nights with no orders).",
+        "Q7": "Which city has the most negative contribution margin per night order?",
+        "Q8": "Night repeat rate: of customers with a night order since launch, what % placed 2 or more?",
+        "Q9": "Refund rate (refunded GMV as % of GMV) for night and day orders since launch.",
+        "Q10": "How many duplicate order rows did you remove?",
+        "Q11": "How many raw rows have timestamps in UTC?",
+        "Q12": "Experiment: night orders per assigned user in the free-delivery and control groups since launch, and the % lift.",
+    }
     for q in js("12_questions.json")["questions"]:
-        with st.expander(q["id"]):
+        q_text = Q_TEXT.get(q["id"], "")
+        title = f"{q['id']}: {q_text}" if q_text else q["id"]
+        with st.expander(title):
+            if q_text:
+                st.markdown(f"**Question:** {q_text}")
+            st.markdown("**SQL Query:**")
             st.code(q["sql"], language="sql")
+            st.markdown("**Answer:**")
             st.json(q["result"])
 if page == "CFO memo":
     st.markdown((ROOT / "docs/CFO_MEMO.md").read_text(encoding="utf-8"))
